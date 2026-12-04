@@ -1,0 +1,22 @@
+# 本地系统
+.DS_Store
+Thumbs.db
+
+# Python 生成
+__pycache__/
+*.pyc
+*.pyo
+
+# Trae 工作区
+.trae/
+.trae-cn/
+.trae-html-share-packages/
+
+# 编辑器
+.vscode/
+.idea/
+
+# 本地日志 / 临时文件
+*.log
+*.tmp
+*.bak
