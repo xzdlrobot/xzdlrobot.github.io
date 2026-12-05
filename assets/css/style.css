@@ -480,7 +480,9 @@ section[id] { scroll-margin-top: 88px; }
 }
 .card {
   position: relative;
-  padding: 34px 32px;
+  display: flex;
+  flex-direction: column;
+  padding: 32px 30px;
   background: #fff;
   border: 1px solid var(--line);
   border-radius: var(--radius-lg);
@@ -518,12 +520,18 @@ section[id] { scroll-margin-top: 88px; }
 }
 .card-icon svg { width: 26px; height: 26px; }
 .card h3 { font-size: 20px; margin-bottom: 12px; }
-.card > p { color: var(--muted); font-size: 15px; }
+.card > p {
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.75;
+  min-height: 5.25em; /* 统一描述区高度，使下方标签对齐 */
+}
 .card-list {
   display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 20px;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 9px;
+  margin-top: 22px;
 }
 .card-list li {
   font-size: 12.5px;
@@ -728,6 +736,7 @@ section[id] { scroll-margin-top: 88px; }
 
   .card-grid, .feature-grid, .contact-inner { grid-template-columns: 1fr; }
   .card, .feature, .about-card { padding: 28px 24px; }
+  .card > p { min-height: 0; }
   .contact-list { padding: 4px 22px; }
   .contact-list li { grid-template-columns: 1fr; gap: 4px; padding: 16px 0; }
   .footer-nav { gap: 16px 24px; }
